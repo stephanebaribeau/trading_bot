@@ -47,6 +47,9 @@ so it is now being validated on new data through paper trading
 | `test_oto.py` | Checks that Alpaca accepts an OTO order with a stop entry |
 | `bot.py` | Paper trading bot that runs the pre-registered strategy each trading day |
 | `tout_fermer.py` | Emergency script: cancels all orders and closes all positions |
+| `niveaux.py` | Shows today's entry price, stop and position size for any stock, after 9:45 a.m. |
+| `tester_ticker.py` | Backtests the strategy on stocks outside the bot's list, without changing it |
+
 
 ## Installation
 
